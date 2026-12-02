@@ -1,4 +1,4 @@
-![Jonathan Wilson | Qualidade, automação e desenvolvimento web](banner.png)
+![Jonathan Wilson | Qualidade, automação e desenvolvimento web](banner.png.png)
 
 ## O que eu faço
 
